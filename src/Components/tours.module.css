@@ -1,0 +1,20 @@
+.tour{
+    /*border:1px solid red;*/
+    width:400px;
+    height:80vh;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+.rela{
+    position:relative;
+}
+.p{
+    position:absolute;
+    top:0%;
+    left:85%;
+    color:white;
+    background-color:green;
+    padding:0px 9px 0 0px
+}
+.image{
+    width:400px
+}

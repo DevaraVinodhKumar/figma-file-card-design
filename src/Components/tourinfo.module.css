@@ -1,0 +1,25 @@
+.main{
+    padding:20px
+}
+.h3{
+    text-align:center;
+}
+.info{
+    text-align:justify;
+    color:#44443E
+}
+.read{
+    text-decoration:none;
+    color:green;
+    font-size:18px
+}
+.btn{
+    margin:50px 100px;
+    padding:8px 40px 8px 40px;
+    font-size:16px;
+    color:green;
+    border:1px solid green;
+    background-color:white;
+    border-radius:6px
+    
+}
